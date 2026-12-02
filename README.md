@@ -114,6 +114,9 @@ Visit this address in your browser:
 ``` text
 http://127.0.0.1:5000
 ```
+``` text
+https://email-spam-detection-using-machine-learning-gyjw-dka1chevv.vercel.app
+```
 
 Paste an email message into the text box and submit it to see the
 prediction.
