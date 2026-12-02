@@ -8,6 +8,8 @@ features and a **K-Nearest Neighbors (KNN)** classifier to make
 predictions. A Flask backend connects the trained model to a simple
 HTML/CSS interface.
 
+Demo link :- https://email-spam-detection-using-machine-learning-gyjw-dka1chevv.vercel.app
+
 ## Features
 
 -   Enter email text and check whether it is Spam or Ham.
